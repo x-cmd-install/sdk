@@ -2,15 +2,15 @@ about:
   description: "The Dart SDK, including the VM, JS and Wasm compilers, analysis, core libraries, and more."
   license: BSD-3-Clause
   homepage: https://dart.dev
-  head: 08e368f
+  head: d3d26b4
   archived: false
   latestVersion: ""
   latestRelease: ""
   latestPrerelease: ""
-  collectedAt: 2026-12-01T18:58:10Z
+  collectedAt: 2026-12-02T21:58:27Z
 timeline:
   created: 2015-05-16
-  lastCommit: 2026-12-01
+  lastCommit: 2026-12-02
   lastVersion: 
   lastRelease: 
   lastPrerelease: 
@@ -21,16 +21,16 @@ popularity:
   release: 0
   contributor: 618
   pullRequest: 1486
-  issue: 62850
+  issue: 62871
 language:
-  Dart: 181731762
-  C++: 25504380
+  Dart: 181934429
+  C++: 25507640
   C: 1961416
   Python: 1242143
   HTML: 743193
   Java: 510565
   JavaScript: 432234
-  WebAssembly: 248461
+  WebAssembly: 242328
   Shell: 105689
   GAP: 99920
   CSS: 76024
@@ -44,76 +44,76 @@ language:
   Go Template: 3402
   CMake: 1598
   Objective-C++: 854
-totalBytes: 212842765
+totalBytes: 213042559
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 0
     openPR: 0
-    closedIssue: 91
-    openIssue: 218
-    commit: 424
+    closedIssue: 93
+    openIssue: 227
+    commit: 467
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 0
     openPR: 2
-    closedIssue: 241
-    openIssue: 353
-    commit: 1221
+    closedIssue: 245
+    openIssue: 366
+    commit: 1264
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 0
     openPR: 2
-    closedIssue: 396
-    openIssue: 441
-    commit: 1920
+    closedIssue: 395
+    openIssue: 454
+    commit: 1963
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
     mergedPR: 0
     openPR: 3
-    closedIssue: 755
-    openIssue: 643
-    commit: 3354
+    closedIssue: 758
+    openIssue: 657
+    commit: 3397
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 0
     mergedPR: 0
     openPR: 4
-    closedIssue: 1599
-    openIssue: 1013
-    commit: 6090
+    closedIssue: 1604
+    openIssue: 1024
+    commit: 6133
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 0
     mergedPR: 1
     openPR: 4
-    closedIssue: 3057
-    openIssue: 1893
-    commit: 12549
+    closedIssue: 3055
+    openIssue: 1902
+    commit: 12576
 total:
   release: 0
   mergedPR: 184
   openPR: 4
-  closedIssue: 54254
-  openIssue: 8596
-  commit: 117246
+  closedIssue: 54261
+  openIssue: 8610
+  commit: 117295
 ---
 path: /home/runner/.x-repo/github.com/dart-lang/sdk
-collectedAt: 2026-12-01T19:03:52Z
+collectedAt: 2026-12-02T22:03:12Z
 loc:
   Dart:
-    code: 4970350
-    comments: 542266
-    blanks: 552409
-    files: 26288
+    code: 4975280
+    comments: 542972
+    blanks: 552915
+    files: 26314
   Cpp:
-    code: 477555
-    comments: 47028
-    blanks: 61974
+    code: 477598
+    comments: 47035
+    blanks: 61980
     files: 652
   Json:
     code: 167852
@@ -121,12 +121,12 @@ loc:
     blanks: 116
     files: 145
   CHeader:
-    code: 133337
+    code: 133357
     comments: 23138
-    blanks: 23859
+    blanks: 23861
     files: 462
   Yaml:
-    code: 85138
+    code: 85154
     comments: 5775
     blanks: 9030
     files: 935
@@ -151,7 +151,7 @@ loc:
     blanks: 1887
     files: 105
   WebAssembly:
-    code: 6715
+    code: 6601
     comments: 154
     blanks: 0
     files: 76
@@ -247,50 +247,54 @@ loc:
     files: 1
   Markdown:
     code: 0
-    comments: 46116
-    blanks: 15350
+    comments: 46133
+    blanks: 15354
     files: 380
   Text:
     code: 0
-    comments: 38617
+    comments: 38668
     blanks: 284
     files: 82
 total:
-  code: 5956830
-  comments: 716829
-  blanks: 674692
-  files: 29563
+  code: 5961734
+  comments: 717612
+  blanks: 675211
+  files: 29589
 ---
-date: "2026-12-01T00:07:49Z"
+date: "2026-12-02T00:04:52Z"
 repo:
   name: github.com/dart-lang/sdk
-  commit: b9da216862b71c7d26654313ce6c5ec9cc226ee7
+  commit: 9b004338b2f4eeca93ff9cd1e12f032260516de9
 scorecard:
   version: v5.5.0
   commit: c395761df6afe1a69e476bc60a013a94bcbc153f
 score: 8.6
 checks:
-  - name: CI-Tests
-    score: -1
-    reason: no pull request found
-    details: null
-  - name: Maintained
+  - name: Code-Review
     score: 10
-    reason: 30 commit(s) and 27 issue activity found in the last 90 days -- score normalized to 10
+    reason: all changesets reviewed
     details: null
   - name: Packaging
     score: -1
     reason: packaging workflow not detected
     details:
       - 'Warn: no GitHub/GitLab publishing workflow detected.'
+  - name: CI-Tests
+    score: -1
+    reason: no pull request found
+    details: null
   - name: Dependency-Update-Tool
     score: 10
     reason: update tool detected
     details:
       - 'Info: detected update tool: Dependabot: .github/dependabot.yml:1'
-  - name: Code-Review
+  - name: Maintained
     score: 10
-    reason: all changesets reviewed
+    reason: 30 commit(s) and 25 issue activity found in the last 90 days -- score normalized to 10
+    details: null
+  - name: Dangerous-Workflow
+    score: 10
+    reason: no dangerous workflow patterns detected
     details: null
   - name: Token-Permissions
     score: 10
@@ -299,8 +303,8 @@ checks:
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/publish.yml:29'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:20'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/scorecards-analysis.yml:21'
-      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:22'
       - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:21'
+      - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:22'
       - 'Warn: jobLevel ''security-events'' permission set to ''write'': .github/workflows/third-party-deps-scan.yml:55'
       - 'Info: jobLevel ''actions'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:56'
       - 'Info: jobLevel ''contents'' permission set to ''read'': .github/workflows/third-party-deps-scan.yml:57'
@@ -315,25 +319,19 @@ checks:
       - 'Info: Found linked content: SECURITY.md:1'
       - 'Info: Found disclosure, vulnerability, and/or timelines in security policy: SECURITY.md:1'
       - 'Info: Found text in security policy: SECURITY.md:1'
-  - name: Dangerous-Workflow
-    score: 10
-    reason: no dangerous workflow patterns detected
-    details: null
   - name: CII-Best-Practices
     score: 2
     reason: 'badge detected: InProgress'
+    details: null
+  - name: Signed-Releases
+    score: -1
+    reason: no releases found
     details: null
   - name: SAST
     score: 0
     reason: no SAST tool detected
     details:
       - 'Warn: no pull requests merged into dev branch'
-  - name: License
-    score: 10
-    reason: license file detected
-    details:
-      - 'Info: project has a license file: LICENSE:0'
-      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
   - name: Fuzzing
     score: 10
     reason: project is fuzzed
@@ -341,10 +339,6 @@ checks:
       - 'Info: OSSFuzz integration found'
       - 'Info: CppLibFuzzer integration found: runtime/vm/libfuzzer/dart_libfuzzer.cc:85'
       - 'Info: CppLibFuzzer integration found: runtime/vm/libfuzzer/dart_libfuzzer.cc:85'
-  - name: Signed-Releases
-    score: -1
-    reason: no releases found
-    details: null
   - name: Binary-Artifacts
     score: 10
     reason: no binaries found in the repo
@@ -368,6 +362,12 @@ checks:
       - 'Warn: ''up-to-date branches'' is disabled on branch ''main'''
       - 'Warn: no status checks found to merge onto branch ''main'''
       - 'Warn: PRs are not required to make changes on branch ''main''; or we don''t have data to detect it.If you think it might be the latter, make sure to run Scorecard with a PAT or use Repo Rules (that are always public) instead of Branch Protection settings'
+  - name: License
+    score: 10
+    reason: license file detected
+    details:
+      - 'Info: project has a license file: LICENSE:0'
+      - 'Info: FSF or OSI recognized license: BSD 3-Clause "New" or "Revised" License: LICENSE:0'
   - name: Vulnerabilities
     score: 10
     reason: 0 existing vulnerabilities detected
