@@ -14,15 +14,15 @@ x install sdk
 
 ## Code insight
 
-Total: **5,969,399** lines of code across **28545** files in the top 5 languages.
+Total: **5,981,130** lines of code across **28582** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Dart | 4,995,794 | 545,404 | 554,680 | 26351 |
-| Cpp | 477,842 | 47,136 | 61,988 | 652 |
+| Dart | 5,006,145 | 546,797 | 555,851 | 26387 |
+| Cpp | 479,147 | 47,292 | 62,104 | 653 |
 | Json | 167,852 | 0 | 116 | 145 |
-| CHeader | 133,406 | 23,157 | 23,865 | 462 |
-| Yaml | 85,260 | 5,763 | 9,028 | 935 |
+| CHeader | 133,468 | 23,176 | 23,871 | 462 |
+| Yaml | 85,273 | 5,763 | 9,030 | 935 |
 
 ## OpenSSF Scorecard
 
@@ -30,8 +30,8 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Packaging** (-1/10) — packaging workflow not detected
 - **CI-Tests** (-1/10) — no pull request found
+- **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 
 ## Source
@@ -42,22 +42,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 11,373 · **Forks**: 1,960 · **Open issues**: 62,895 · **Contributors**: 619
+- **Stars**: 11,374 · **Forks**: 1,961 · **Open issues**: 62,904 · **Contributors**: 619
 
 ## Totals (cumulative)
 
-- **Releases**: 0 · **Merged PRs**: 184 · **Open PRs**: 4 · **Closed issues**: 54267 · **Open issues**: 8628 · **Commits**: 117355
+- **Releases**: 0 · **Merged PRs**: 184 · **Open PRs**: 4 · **Closed issues**: 54276 · **Open issues**: 8628 · **Commits**: 117400
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 0 | 0 | 90 | 218 | 527 |
-| last60d | 2026-10-05 | 0 | 0 | 2 | 240 | 378 | 1324 |
-| 90d | 2026-09-05 | 0 | 0 | 2 | 395 | 466 | 2023 |
-| last180d | 2026-06-07 | 0 | 0 | 3 | 761 | 675 | 3457 |
-| 360d | 2025-12-09 | 0 | 0 | 4 | 1594 | 1033 | 6193 |
-| last720d | 2024-12-14 | 0 | 1 | 4 | 3057 | 1918 | 12587 |
+| 30d | 2026-11-05 | 0 | 0 | 0 | 92 | 213 | 570 |
+| last60d | 2026-10-06 | 0 | 0 | 2 | 234 | 373 | 1367 |
+| 90d | 2026-09-06 | 0 | 0 | 2 | 397 | 469 | 2066 |
+| last180d | 2026-06-08 | 0 | 0 | 3 | 758 | 676 | 3500 |
+| 360d | 2025-12-10 | 0 | 0 | 4 | 1594 | 1037 | 6236 |
+| last720d | 2024-12-15 | 0 | 1 | 4 | 3062 | 1922 | 12631 |
 
 ## Improve this data
 
@@ -68,4 +68,4 @@ Install metadata for sdk lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T01:54:55Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T08:45:59Z._
